@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu compliance check
+name: xiaohongshu-compliance-check
 description: >-
   小红书发布前自查：极限词、功效夸大、站外导流、软广未披露、AI 未声明、侵权素材，给出可替换的改法。Pre-publish risk check for a
   Xiaohongshu draft. 只审稿。

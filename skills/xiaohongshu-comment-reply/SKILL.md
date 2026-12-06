@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu comment reply
+name: xiaohongshu-comment-reply
 description: >-
   整理主人贴来的小红书评论和私信，分类并起草回复，挑出可做新笔记的问题。 Draft replies to Xiaohongshu comments the
   owner pastes. 只出草稿，主人自己回。

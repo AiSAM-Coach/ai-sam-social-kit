@@ -1,5 +1,5 @@
 ---
-name: Facebook shared rules
+name: facebook-shared-rules
 description: >-
   Shared safety rules and sourced platform notes for every Facebook draft skill
   (Pages, Reels, Groups): drafts only, fact-check, AI and paid-partnership

@@ -1,5 +1,5 @@
 ---
-name: YouTube description and chapters
+name: youtube-description-and-chapters
 description: >-
   Draft a YouTube description (first lines, links, disclosure lines) and valid
   chapter timestamps from a transcript or edit notes. Drafting only.

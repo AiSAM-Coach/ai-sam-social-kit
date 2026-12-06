@@ -1,5 +1,5 @@
 ---
-name: YouTube script
+name: youtube-script
 description: >-
   Draft a long-form YouTube script: two scored hook options, the turn, beats
   with on-screen notes, payoff and one ask, with a runtime estimate. Drafting

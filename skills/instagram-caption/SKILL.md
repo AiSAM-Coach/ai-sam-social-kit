@@ -1,5 +1,5 @@
 ---
-name: Instagram caption
+name: instagram-caption
 description: >-
   Draft and lint an Instagram caption: the visible first line, body, one ask,
   search phrases and up to five hashtags. Drafting only; no posting.

@@ -1,5 +1,5 @@
 ---
-name: Instagram viral research
+name: instagram-viral-research
 description: >-
   Rank public Reels in a niche by how far each beat its own account's median,
   name the hook shape, and draft the owner's version. Research and drafts only.

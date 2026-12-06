@@ -1,5 +1,5 @@
 ---
-name: TikTok account audit
+name: tiktok-account-audit
 description: >-
   Audit a TikTok account from what the owner pastes or exports (profile, recent
   videos, TikTok Studio analytics): profile, hooks, retention, and next

@@ -1,5 +1,5 @@
 ---
-name: Instagram reel
+name: instagram-reel
 description: >-
   Draft an Instagram Reel from one true idea: three hook options, a spoken
   script, on-screen text and a timed beat sheet. Drafting only; no posting.

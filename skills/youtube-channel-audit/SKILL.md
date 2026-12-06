@@ -1,5 +1,5 @@
 ---
-name: YouTube channel audit
+name: youtube-channel-audit
 description: >-
   Audit a YouTube channel from what the owner pastes or exports (Studio
   analytics, video list, channel page): packaging, retention, topics, and the

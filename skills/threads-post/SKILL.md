@@ -1,5 +1,5 @@
 ---
-name: Threads post
+name: threads-post
 description: >-
   Draft a Threads post or multi-post chain: a first line that starts a
   conversation, 500-character fit, one topic tag and an optional text

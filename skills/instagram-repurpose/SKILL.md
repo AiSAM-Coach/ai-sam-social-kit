@@ -1,5 +1,5 @@
 ---
-name: Instagram repurpose
+name: instagram-repurpose
 description: >-
   Turn one long asset the owner owns into a week of standalone Instagram Reels
   and carousels. Extracts and drafts only; no posting.

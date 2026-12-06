@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu note body and tags
+name: xiaohongshu-note-body-and-tags
 description: >-
   写小红书笔记正文和话题标签：开头、分段干货、关键词布局、一个互动引导、配图顺序。Draft a Xiaohongshu 笔记 body, image
   order and tags in Chinese. 只出草稿。

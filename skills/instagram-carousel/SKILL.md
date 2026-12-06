@@ -1,5 +1,5 @@
 ---
-name: Instagram carousel
+name: instagram-carousel
 description: >-
   Draft an Instagram carousel: cover hook, slide-by-slide copy, recap, one call
   to action and a caption. Copy first; no upload.

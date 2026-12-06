@@ -1,5 +1,5 @@
 ---
-name: Instagram profile
+name: instagram-profile
 description: >-
   Score a public Instagram profile with a 12-part heuristic rubric and draft
   rewrites for the weakest fields. Advisory only; no login or profile edits.

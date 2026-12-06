@@ -1,5 +1,5 @@
 ---
-name: YouTube Shorts
+name: youtube-shorts
 description: >-
   Draft YouTube Shorts: pick self-contained moments from a long video's
   transcript or write a new Short, with a new first line, on-screen text and a

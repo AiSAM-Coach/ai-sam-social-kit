@@ -1,5 +1,5 @@
 ---
-name: YouTube comment reply
+name: youtube-comment-reply
 description: >-
   Triage comments the owner pastes from their own YouTube videos and draft
   replies, pin suggestions and video ideas. Drafting only; the owner replies.

@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu note title and cover
+name: xiaohongshu-note-title-and-cover
 description: >-
   写小红书笔记的标题和封面方案（封面大字、构图、3:4 竖图），给 5 个标题选 2 个。Draft a Xiaohongshu 笔记 title and
   cover brief in Chinese. 只出草稿。

@@ -1,5 +1,5 @@
 ---
-name: Threads profile audit
+name: threads-profile-audit
 description: >-
   Audit a Threads profile and recent posts from what the owner pastes or the
   public profile: bio, links, post patterns, reply habits and next experiments.

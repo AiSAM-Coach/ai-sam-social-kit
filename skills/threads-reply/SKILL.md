@@ -1,5 +1,5 @@
 ---
-name: Threads reply
+name: threads-reply
 description: >-
   Draft replies to comments on the owner's Threads posts, and thoughtful replies
   to other people's posts the owner chooses. Drafting only; the owner replies.

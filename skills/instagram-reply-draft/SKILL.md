@@ -1,5 +1,5 @@
 ---
-name: Instagram reply draft
+name: instagram-reply-draft
 description: >-
   Triage comments under the owner's own Instagram posts and draft replies in
   priority order. Drafts only; the owner pastes replies by hand.

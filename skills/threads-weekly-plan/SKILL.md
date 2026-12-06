@@ -1,5 +1,5 @@
 ---
-name: Threads weekly plan
+name: threads-weekly-plan
 description: >-
   Draft a one-week Threads plan from the owner's goals and real material: post
   mix, daily drafts to write, reply time blocks and what to measure. Planning

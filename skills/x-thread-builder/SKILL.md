@@ -1,5 +1,5 @@
 ---
-name: X thread builder
+name: x-thread-builder
 description: >-
   Structure an X thread from real material: opener, one idea per post, proof,
   payoff and a single ask, with per-post character counts. Drafting only; hand

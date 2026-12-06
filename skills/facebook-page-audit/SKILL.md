@@ -1,5 +1,5 @@
 ---
-name: Facebook Page audit
+name: facebook-page-audit
 description: >-
   Audit a Facebook Page from what the owner pastes or exports (Page info, recent
   posts, Meta Business Suite insights): profile, content mix, and next

@@ -1,5 +1,5 @@
 ---
-name: Instagram story
+name: instagram-story
 description: >-
   Draft a day's Instagram Stories: frame order, sticker choice, and a
   conversation funnel that starts only after someone taps. Drafting only.

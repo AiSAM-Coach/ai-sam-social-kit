@@ -18,7 +18,7 @@ Each platform has a `<platform>-shared-rules` skill. Load it first.
 
 ## Install
 
-Copy the skill folders you want from `skills/` into your agent's skills directory, then read each `SKILL.md` before use. There are no scripts, dependencies or install commands.
+Copy the skill folders you want from `skills/` into your agent's skills directory, then read each `SKILL.md` before use. A skill folder needs no scripts to work; included scripts are optional helpers. There are no dependencies or install commands. `scripts/check-skills.mjs` only checks this repo, and CI runs it.
 
 ### Claude Code
 

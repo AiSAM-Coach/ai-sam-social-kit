@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu shared rules
+name: xiaohongshu-shared-rules
 description: >-
   小红书（RED）草稿技能的通用规则和平台要点：只出草稿、事实核查、AI 内容声明、商业合作披露、不登录不抓取。Shared rules for every
   xiaohongshu-* draft skill.

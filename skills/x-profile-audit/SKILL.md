@@ -1,5 +1,5 @@
 ---
-name: X profile audit
+name: x-profile-audit
 description: >-
   Audit an X profile and recent posts from what the owner pastes or the public
   profile: bio, pinned post, header, post mix and reply habits, with next
