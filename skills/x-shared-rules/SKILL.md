@@ -1,5 +1,5 @@
 ---
-name: X shared rules
+name: x-shared-rules
 description: >-
   Shared safety rules and platform notes for the new X draft skills, and how
   they chain with the existing x-real-voice-editor, x-growth-from-ranking-code,

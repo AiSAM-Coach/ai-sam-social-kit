@@ -1,5 +1,5 @@
 ---
-name: Facebook Reel
+name: facebook-reel
 description: >-
   Draft a Facebook Reel: hook, beat script with on-screen text, caption and
   cross-post notes from Instagram. Drafting only; no upload.

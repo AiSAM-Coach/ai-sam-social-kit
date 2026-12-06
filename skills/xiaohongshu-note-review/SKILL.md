@@ -1,5 +1,5 @@
 ---
-name: Xiaohongshu note review
+name: xiaohongshu-note-review
 description: >-
   小红书笔记复盘：根据主人提供的笔记数据（曝光、点击、点赞、收藏、评论、涨粉），找出原因并给下一轮实验。Review Xiaohongshu note
   results. 只读，不登录不抓取。

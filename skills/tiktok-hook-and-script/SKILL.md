@@ -1,5 +1,5 @@
 ---
-name: TikTok hook and script
+name: tiktok-hook-and-script
 description: >-
   Draft a TikTok video: 5 hook options for the first 1–3 seconds, a beat script
   with on-screen text and shot notes, payoff and one ask. Drafting only.

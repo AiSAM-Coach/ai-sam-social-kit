@@ -1,5 +1,5 @@
 ---
-name: Instagram weekly plan
+name: instagram-weekly-plan
 description: >-
   Draft a week's Instagram plan: formats, angles from real events, timing notes
   and a short engagement list. A plan only; nothing is scheduled.

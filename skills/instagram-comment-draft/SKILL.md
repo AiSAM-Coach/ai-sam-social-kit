@@ -1,5 +1,5 @@
 ---
-name: Instagram comment draft
+name: instagram-comment-draft
 description: >-
   Draft comments on other people's Instagram posts that add a specific point and
   do not pitch. Drafts only; no auto-commenting or engagement pods.

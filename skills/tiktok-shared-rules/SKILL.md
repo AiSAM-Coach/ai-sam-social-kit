@@ -1,5 +1,5 @@
 ---
-name: TikTok shared rules
+name: tiktok-shared-rules
 description: >-
   Shared safety rules and sourced platform notes for every TikTok draft skill:
   drafts only, fact-check, AI-generated content and branded content disclosure,

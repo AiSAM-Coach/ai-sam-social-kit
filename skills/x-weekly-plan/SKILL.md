@@ -1,5 +1,5 @@
 ---
-name: X weekly plan
+name: x-weekly-plan
 description: >-
   Draft a one-week X plan from the owner's goals and real material: daily posts,
   one thread or Article, reply targets chosen by the owner, and what to measure.

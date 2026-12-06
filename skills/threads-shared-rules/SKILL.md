@@ -1,5 +1,5 @@
 ---
-name: Threads shared rules
+name: threads-shared-rules
 description: >-
   Shared safety rules and sourced platform notes for every Threads draft skill:
   drafts only, fact-check, AI and paid-partnership disclosure, no login or

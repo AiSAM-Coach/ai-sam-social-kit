@@ -1,5 +1,5 @@
 ---
-name: TikTok trend research
+name: tiktok-trend-research
 description: >-
   Turn trends the owner sees, pastes or opens on public pages into on-brand
   TikTok ideas with fit and risk checks. Research only; no scraping or login.

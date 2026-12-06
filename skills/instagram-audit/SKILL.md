@@ -1,5 +1,5 @@
 ---
-name: Instagram audit
+name: instagram-audit
 description: >-
   Audit the owner's own Instagram posts from pasted Insights: outlier multiple,
   hold at 3 seconds, sends per reach, and what to stop making. Analysis only; no

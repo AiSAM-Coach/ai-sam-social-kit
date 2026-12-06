@@ -1,5 +1,5 @@
 ---
-name: Instagram shared rules
+name: instagram-shared-rules
 description: >-
   Shared safety rules for every Instagram draft skill: drafts only, fact-check,
   AI and paid-partnership disclosure, no login or auto-posting. Load before

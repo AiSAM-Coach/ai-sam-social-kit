@@ -1,5 +1,5 @@
 ---
-name: TikTok caption
+name: tiktok-caption
 description: >-
   Draft a TikTok caption with search words up front, one ask and a few specific
   hashtags, plus cover text. Drafting only; no posting.

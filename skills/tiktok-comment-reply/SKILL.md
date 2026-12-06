@@ -1,5 +1,5 @@
 ---
-name: TikTok comment reply
+name: tiktok-comment-reply
 description: >-
   Triage comments the owner pastes from their own TikTok videos and draft text
   replies or reply-video ideas. Drafting only; the owner replies.

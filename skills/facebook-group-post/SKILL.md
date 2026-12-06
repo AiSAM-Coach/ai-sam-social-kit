@@ -1,5 +1,5 @@
 ---
-name: Facebook group post
+name: facebook-group-post
 description: >-
   Draft a post for a Facebook Group the owner runs or belongs to: rule check,
   value-first copy, discussion prompt and moderation notes. Drafting only.

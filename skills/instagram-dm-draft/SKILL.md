@@ -1,5 +1,5 @@
 ---
-name: Instagram DM draft
+name: instagram-dm-draft
 description: >-
   Draft Instagram DMs for keyword delivery, warm follow-up or a specific collab
   pitch, plus two follow-ups. Drafts only; no bulk or auto-send.

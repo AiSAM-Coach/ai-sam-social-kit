@@ -1,5 +1,5 @@
 ---
-name: Facebook comment reply
+name: facebook-comment-reply
 description: >-
   Triage comments and Page messages the owner pastes and draft replies,
   including complaints and scam warnings. Drafting only; the owner replies.

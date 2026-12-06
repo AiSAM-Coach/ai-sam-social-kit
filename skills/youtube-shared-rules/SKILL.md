@@ -1,5 +1,5 @@
 ---
-name: YouTube shared rules
+name: youtube-shared-rules
 description: >-
   Shared safety rules and sourced platform facts for every YouTube draft skill
   (long-form and Shorts): drafts only, fact-check, AI and paid-promotion

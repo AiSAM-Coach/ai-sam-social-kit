@@ -1,5 +1,5 @@
 ---
-name: Facebook Page post
+name: facebook-page-post
 description: >-
   Draft a Facebook Page post (text, photo, link or album): first lines, body,
   one ask, link placement and alt text. Drafting only; no posting.

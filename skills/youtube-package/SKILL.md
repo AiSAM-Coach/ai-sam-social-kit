@@ -1,5 +1,5 @@
 ---
-name: YouTube package
+name: youtube-package
 description: >-
   Draft a YouTube title and thumbnail brief as one unit, rank options, and lint
   length and wording. Use for new videos or repackaging an old one. Drafting
