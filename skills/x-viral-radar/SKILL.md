@@ -101,43 +101,7 @@ Replies: 1–2 lines, owner's voice, add something they actually do, no copied j
 
 ### 5. Intent links and the 280 cap
 
-Build `https://x.com/intent/post?text=` plus URL-encoded text. For replies, add `in_reply_to={id}`.
-
-Weighted length: CJK and emoji count as 2, other characters (including newlines and spaces) count as 1. Cap is 280. Do not include a raw URL unless you have also counted it (a link is typically heavier than its visible characters).
-
-Check by decoding the `text=` value back to the draft and confirming it matches. If a draft is over 280, cut it; do not ship an over-limit link.
-
-Python check:
-
-```python
-from urllib.parse import quote, unquote
-
-def weighted_len(s):
-    n = 0
-    for ch in s:
-        o = ord(ch)
-        if (0x1100 <= o <= 0x11FF or 0x2E80 <= o <= 0x9FFF
-            or 0xA960 <= o <= 0xA97F or 0xAC00 <= o <= 0xD7AF
-            or 0xF900 <= o <= 0xFAFF or 0xFE10 <= o <= 0xFE1F
-            or 0xFE30 <= o <= 0xFE4F or 0xFF00 <= o <= 0xFFEF
-            or 0x1F000 <= o <= 0x1FFFF or 0x20000 <= o <= 0x2CEAF
-            or 0x2300 <= o <= 0x23FF or 0x2600 <= o <= 0x27BF
-            or 0x2B00 <= o <= 0x2BFF or 0xFE00 <= o <= 0xFE0F
-            or o == 0x200D or o > 0xFFFF):
-            n += 2
-        else:
-            n += 1
-    return n
-
-def intent_url(text, reply_to=None):
-    enc = quote(text, safe="")
-    assert unquote(enc) == text
-    if weighted_len(text) > 280:
-        raise ValueError("over 280")
-    if reply_to:
-        return f"https://x.com/intent/post?in_reply_to={reply_to}&text={enc}"
-    return f"https://x.com/intent/post?text={enc}"
-```
+Run `python3 scripts/intent_link.py [--reply-to ID] "draft"` from this skill's folder, or pipe the draft on stdin. It prints the weighted length and the link, and exits 1 over 280. Ship only links it printed.
 
 ### 6. Write the output file
 
